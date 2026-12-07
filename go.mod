@@ -5,7 +5,7 @@ go 1.26.3
 tool gotest.tools/gotestsum
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/containerd/containerd/v2 v2.3.4
 	github.com/containerd/errdefs v1.0.0
 	github.com/docker/go-units v0.5.0
